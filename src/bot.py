@@ -9,7 +9,8 @@ class MatiBot(commands.Bot):
 
     async def setup_hook(self):
         extensions = [
-            "cogs.test"
+            "cogs.test",
+            "cogs.deadlock"
         ]
         for ext in extensions:
             await self.load_extension(ext)
